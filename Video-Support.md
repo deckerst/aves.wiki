@@ -1,3 +1,8 @@
+Aves plays videos thanks to `FFmpeg`, via the `fijkplayer` and `ijkplayer` projects. These projects are forked to customize the FFmpeg build configuration:
+* `ijkplayer`: https://github.com/deckerst/ijkplayer-befovy/tree/aves
+* `fijkplayer`: https://github.com/deckerst/fijkplayer/tree/aves
+
+# FFmpeg Build Configuration
 ```
 External libraries:
 openssl			xlib			zlib
@@ -65,3 +70,11 @@ Enabled outdevs:
 
 License: LGPL version 2.1 or later
 ```
+
+# FFmpeg Library Versions
+* FFmpeg       : ff4.0--ijk0.8.20--20180704--001
+* libavutil    : 56.14.100
+* libavcodec   : 58.18.100
+* libavformat  : 58.12.100
+* libswscale   : 5.1.100
+* libswresample: 3.1.100
