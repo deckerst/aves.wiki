@@ -5,6 +5,7 @@ As of v0.8.7, backed by `befovy/ijkplayer` & `befovy/FFmpeg ff4.0--ijk0.8.25--20
 * ✔️ can play if only the video or audio stream is supported
 * ❌ crash when calling `seekTo` for some files (cf [issue](https://github.com/befovy/fijkplayer/issues/360), related to artwork stream) by default, but workaround by downgrading FFmpeg to `ff4.0--ijk0.8.20--20180704--001`
 * ❌ HW acceleration (disabled by default) yields edge smear / green bar for videos with non-16x dimension, cf [issue](https://github.com/flutter/flutter/issues/34642)
+* ❌ HW acceleration codecs intermittently fail (e.g. `[OMX.Exynos.avc.dec] ERROR(0x8000100b)`) when starting some videos (e.g. MP2TS with h264/HDPR)
 
 # flutter_ijkplayer
 As of v0.3.5+1, backed by `CaiJingLong/ijkplayer` & `bilibili/FFmpeg ff3.4--ijk0.8.7--20180103--001`:
