@@ -14,11 +14,12 @@ As of v0.3.5+1, backed by `CaiJingLong/ijkplayer` & `bilibili/FFmpeg ff3.4--ijk0
 * ✔️ can play if only the video or audio stream is supported
 * ❌ unmaintained
 * ❌ HW acceleration (enabled by default) yields edge smear / green bar for videos with non-16x dimension, cf [issue](https://github.com/flutter/flutter/issues/34642)
+* ❌ HW acceleration codecs intermittently fail (e.g. `[OMX.Exynos.avc.dec] ERROR(0x8000100b)`) when starting some videos (e.g. MP2TS with h264/HDPR)
 
 # video_player
 As of v0.10.8+2, backed by ExoPlayer:
 * ❌ unsupported content URIs (by default, but trivial by fork)
-* ❌ unsupported AVI/XVID, AC3
+* ❌ limited codec support (unsupported AVI/XVID, AC3)
 * ❌ cannot play if only the video or audio stream is supported
 
 # brendan-duncan/image
