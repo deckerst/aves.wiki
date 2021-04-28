@@ -17,14 +17,15 @@ avfilter		avutil			swscale
 Programs:
 
 Enabled decoders:
-aac			h263p			mp3on4
-aac_latm		h264			mp3on4float
-ac3			hevc			mpeg4
-ac3_fixed		mjpeg			vp6
-flac			mp3			vp6a
-flv			mp3adu			vp6f
-h263			mp3adufloat		vp8
-h263i			mp3float		vp9
+aac			h263p			mp3on4float
+aac_latm		h264			mpeg4
+ac3			hevc			opus
+ac3_fixed		mjpeg			pcm_s16le
+eac3			mp3			vp6
+flac			mp3adu			vp6a
+flv			mp3adufloat		vp6f
+h263			mp3float		vp8
+h263i			mp3on4			vp9
 
 Enabled encoders:
 mjpeg			png
@@ -34,16 +35,18 @@ Enabled hwaccels:
 Enabled parsers:
 aac			h263			mpegaudio
 aac_latm		h264			mpegvideo
-ac3			hevc			vp9
-flac			mpeg4video
+ac3			hevc			opus
+flac			mpeg4video		vp9
 
 Enabled demuxers:
-aac			flv			mov
-ac3			hevc			mp3
-avi			loas			mpegps
-concat			m4v			mpegts
-data			matroska		mpegvideo
-flac			mjpeg			webm_dash_manifest
+aac			flac			mov
+ac3			flv			mp3
+asf			hevc			mpegps
+asf_o			loas			mpegts
+avi			m4v			mpegvideo
+concat			matroska		pcm_s16le
+data			mjpeg			webm_dash_manifest
+eac3
 
 Enabled muxers:
 mov			mp4
@@ -58,11 +61,11 @@ data
 Enabled filters:
 
 Enabled bsfs:
-aac_adtstoasc		h264_redundant_pps	null
+aac_adtstoasc		h264_mp4toannexb	mpeg4_unpack_bframes
+eac3_core		h264_redundant_pps	null
 extract_extradata	hevc_metadata		vp9_raw_reorder
 filter_units		hevc_mp4toannexb	vp9_superframe
 h264_metadata		mpeg2_metadata		vp9_superframe_split
-h264_mp4toannexb	mpeg4_unpack_bframes
 
 Enabled indevs:
 
