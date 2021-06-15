@@ -17,15 +17,16 @@ avfilter		avutil			swscale
 Programs:
 
 Enabled decoders:
-aac			h263p			mp3on4float
-aac_latm		h264			mpeg4
-ac3			hevc			opus
-ac3_fixed		mjpeg			pcm_s16le
-eac3			mp3			vp6
-flac			mp3adu			vp6a
-flv			mp3adufloat		vp6f
-h263			mp3float		vp8
-h263i			mp3on4			vp9
+aac			h263p			mpeg4
+aac_latm		h264			opus
+ac3			hevc			pcm_s16le
+ac3_fixed		mjpeg			pgssub
+ass			mp3			subrip
+eac3			mp3adu			vp6
+flac			mp3adufloat		vp6a
+flv			mp3float		vp6f
+h263			mp3on4			vp8
+h263i			mp3on4float		vp9
 
 Enabled encoders:
 mjpeg			png
