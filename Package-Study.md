@@ -47,3 +47,56 @@ As of v0.22.0:
 * ❌ unsupported `currentColor` ([issue #31](https://github.com/dnfield/flutter_svg/issues/31))
 * ❌ unsupported out of order defs/references ([issue #102](https://github.com/dnfield/flutter_svg/issues/102))
 * ❌ limited support for %, mm or pt unit ([issue #110](https://github.com/dnfield/flutter_svg/issues/110))
+
+# Exif
+
+## drewnoakes/metadata-extractor
+As of v2.16.0:
+* ✔️ license: Apache License 2.0
+* ✔️ language: JVM-friendly
+* ✔️ read many
+* ✔️ structured tags
+* ❌ writing not supported
+
+## AndroidX ExifInterface
+As of v1.3.3:
+* ✔️ license: Apache License 2.0
+* ✔️ language: JVM-friendly
+* ✔️ read/write core image formats
+* ❌ write XMP along existing XMP instead of overwriting
+* ❌ unstructured tags (i.e. flatten the same tag used in different blocks)
+
+## dragon66/pixymeta-android
+As of 2021/09/01:
+* ✔️ license: Eclipse Public License 1.0
+* ✔️ language: JVM-friendly
+* ✔️ read/write core image formats
+* ✔️ structured tags
+* ❌ inconvenient API
+* ❌ inconvenient release process (fixable by fork)
+
+## sephiroth74/Android-Exif-Extended
+As of v1.0.8:
+* ✔️ license: Apache License 2.0
+* ✔️ language: JVM-friendly
+* ❌ unmaintained
+
+## exiftool/exiftool
+As of v12.30:
+* ✔️ license: Perl Artistic License
+* ❌ language: Perl
+* ✔️ read/write most
+* ❌ heavy
+
+## Exiv2/exiv2
+As of v0.27.4:
+* ❌ license: GPL 2.0, preventing use of other libraries with incompatible licenses
+* ❌ language: C++
+* ✔️ read/write most
+
+## libexif/libexif
+As of v0.6.22:
+* ✔️ license:  LGPL 2.1
+* ❌ language: C
+* ✔️ read/write some image formats
+* ❌ which formats?
