@@ -74,6 +74,8 @@ As of 2021/09/01:
 * ✔️ structured tags
 * ❌ inconvenient API
 * ❌ inconvenient release process (fixable by fork)
+* ❌ fail to open some files (String/byte[] issue)
+* ❌ fail to read Exif in PNG
 
 ## sephiroth74/Android-Exif-Extended
 As of v1.0.8:
