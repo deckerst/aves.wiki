@@ -75,7 +75,8 @@ As of 2021/09/01:
 * ❌ inconvenient API
 * ❌ inconvenient release process (fixable by fork)
 * ❌ fail to open some files (String/byte[] issue)
-* ❌ fail to read Exif in PNG
+* ❌ missing Exif in PNG
+* ❌ partial/missing Exif in TIFF
 
 ## sephiroth74/Android-Exif-Extended
 As of v1.0.8:
