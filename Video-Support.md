@@ -18,16 +18,16 @@ Programs:
 
 Enabled decoders:
 aac			h264			pcm_s16le
-aac_latm		hevc			subrip
-ac3			mjpeg			theora
-ac3_fixed		mp3			vorbis
-ass			mp3adu			vp3
-eac3			mp3adufloat		vp6
-flac			mp3float		vp6a
-flv			mp3on4			vp6f
-h263			mp3on4float		vp8
-h263i			mpeg4			vp9
-h263p			opus
+aac_latm		hevc			pcm_u8
+ac3			mjpeg			subrip
+ac3_fixed		mp3			theora
+ass			mp3adu			vorbis
+eac3			mp3adufloat		vp3
+flac			mp3float		vp6
+flv			mp3on4			vp6a
+h263			mp3on4float		vp6f
+h263i			mpeg4			vp8
+h263p			opus			vp9
 
 Enabled encoders:
 mjpeg			png
