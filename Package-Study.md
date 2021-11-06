@@ -5,7 +5,7 @@ As of v0.8.7, backed by `befovy/ijkplayer` & `befovy/FFmpeg ff4.0--ijk0.8.25--20
 * ✔️ support content URIs
 * ✔️ custom codec support (unsupported XVID, AC3 by default)
 * ✔️ can play if only the video or audio stream is supported
-* ❌ crash when calling `seekTo` for some files (cf [issue](https://github.com/befovy/fijkplayer/issues/360), related to artwork stream) by default, but workaround by downgrading FFmpeg to `ff4.0--ijk0.8.20--20180704--001`
+* ❌ crash when calling `seekTo` for some files (cf [issue](https://github.com/befovy/fijkplayer/issues/360), related to artwork stream) by default, but workaround by downgrading FFmpeg to `ff4.0--ijk0.8.20--20180704--001`. Edit 2021/11/06: fixed with `ff4.0--ijk0.8.8--20211030--926`
 * ❌ HW acceleration (disabled by default) yields edge smear / green bar for videos with non-16x dimension, cf [issue](https://github.com/flutter/flutter/issues/34642)
 * ❌ HW acceleration codecs intermittently fail (e.g. `[OMX.Exynos.avc.dec] ERROR(0x8000100b)`) when seek-starting some videos (e.g. MP2TS with h264/HDPR)
 
@@ -19,7 +19,7 @@ As of v0.3.5+1, backed by `CaiJingLong/ijkplayer` & `bilibili/FFmpeg ff3.4--ijk0
 * ❌ HW acceleration codecs intermittently fail (e.g. `[OMX.Exynos.avc.dec] ERROR(0x8000100b)`) when seek-starting some videos (e.g. MP2TS with h264/HDPR)
 
 ## solid-software/flutter_vlc_player
-As of v6.0.1, backed by VLC:
+As of v6.0.1, backed by `VLC`:
 * ❌ unsupported content URIs
 * ✔️ extensive codec support
 * ✔️ HW acceleration yields no edge smear / green bar
@@ -27,7 +27,7 @@ As of v6.0.1, backed by VLC:
 * ❌ large: release appbundle (for android-arm64) at 70 MB v. 22 MB with `fijkplayer` v. 16 MB with `video_player`
 
 ## video_player (flutter/plugins)
-As of v2.1.1, backed by ExoPlayer & device codecs:
+As of v2.1.1, backed by `ExoPlayer` & device codecs:
 * ✔️ support content URIs (via `network` constructor)
 * ❌ limited codec support (unsupported AVI/XVID, AC3, H.264 High?, unseekable FLV)
 * ❌ cannot play if only the video or audio stream is supported
