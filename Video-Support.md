@@ -78,7 +78,7 @@ License: LGPL version 2.1 or later
 ```
 
 # FFmpeg Library Versions
-* FFmpeg       : ff4.0--ijk0.8.20--20180704--001
+* FFmpeg       : ff4.0--ijk0.8.8--20211030--926
 * libavutil    : 56.14.100
 * libavcodec   : 58.18.100
 * libavformat  : 58.12.100
