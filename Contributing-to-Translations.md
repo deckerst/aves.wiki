@@ -15,13 +15,12 @@ The `Terms of Services` are only available in English, for now. Given that 1) it
 # Structure of `app_en.arb`
 
 ## General
+
 Most lines are like this:
 ```json
 "entryActionRotateCW": "Rotate clockwise",
 ```
-In that example, `Rotate clockwise` __must__ be translated, and `"entryActionRotateCW"` is the
-key. The key gives some hint where and how it's used in the app (e.g.
-`"...Tooltip"`, `"...DialogTitle"`).
+In that example, `Rotate clockwise` __must__ be translated, and `"entryActionRotateCW"` is the key. The key gives some hint where and how it's used in the app (e.g. `"...Tooltip"`, `"...DialogTitle"`).
 
 ## Plural
 
@@ -62,6 +61,14 @@ Some lines are like this:
 Blocks of lines starting with `@` __should not__ be translated. They are only in the English reference file, and they are removed from the translated files.
 
 This kind of block defines placeholders used in the translation of the associated key. It also sometimes provides additional context or usage examples, to help with the translation.
+
+# Structure of `strings.xml`
+
+Lines to translate are like this:
+```xml
+    <string name="analysis_channel_name">Media scan</string>
+```
+In that example, `Media scan` __must__ be translated, and `"analysis_channel_name"` is the key. The key gives some hint where and how it's used in the app.
 
 # Terminology
 
