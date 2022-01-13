@@ -2,11 +2,11 @@ Thanks for your interest in translating the app!
 
 # What to Translate
 
-The reference files are in English. Words and sentences used in the app are in these files:
+The reference files are in English. Words and sentences used in the app are in these files, which __must__ be translated:
 - [app_en.arb](https://raw.githubusercontent.com/deckerst/aves/develop/lib/l10n/app_en.arb),
 - [strings.xml](https://raw.githubusercontent.com/deckerst/aves/develop/android/app/src/main/res/values/strings.xml).
 
-Additionally, the app descriptions (used on the Play Store and F-Droid) could be translated, but this is not essential:
+Additionally, the app descriptions (used on the Play Store and F-Droid) __could__ be translated, but this is not essential:
 - [short_description.txt](https://raw.githubusercontent.com/deckerst/aves/develop/fastlane/metadata/android/en-US/short_description.txt),
 - [full_description.txt](https://raw.githubusercontent.com/deckerst/aves/develop/fastlane/metadata/android/en-US/full_description.txt).
 
@@ -16,17 +16,17 @@ The `Terms of Services` are only available in English, for now. Given that 1) it
 
 ## General
 Most lines are like this:
-```
+```json
 "entryActionRotateCW": "Rotate clockwise",
 ```
-In that example, `Rotate clockwise` should be translated, and `"entryActionRotateCW"` is the
+In that example, `Rotate clockwise` __must__ be translated, and `"entryActionRotateCW"` is the
 key. The key gives some hint where and how it's used in the app (e.g.
 `"...Tooltip"`, `"...DialogTitle"`).
 
 ## Plural
 
 Some lines are like this:
-```
+```json
   "itemCount": "{count, plural, =1{1 item} other{{count} items}}",
   "@itemCount": {
     "placeholders": {
@@ -38,11 +38,30 @@ In that example, variations of the sentence are provided to handle singular and 
 - `=1` when there is only one item,
 - `other` when there are 0 or more than 1 item.
 
-`1 item` and `{count} items` are the language-dependent parts that should be translated, the rest is code syntax and should stay as it is. The block of lines starting with `@` is required in the English reference file, but it should be removed from the translated file.
+`1 item` and `{count} items` are the language-dependent parts that __must__ be translated, the rest is code syntax and __should not__ be translated.
 
-Some languages do not need plural variations, some languages have more variations than English. Even if there are no variations, the case `other` should always be there. Other cases you can use are `=0`, `=2`, `=few`, `=many`.
+Some languages do not need plural variations, some languages have more variations than English. Even if there are no variations, the case `other` __must__ be there. Other cases you can use are `=0`, `=2`, `=few`, `=many`.
 
 For reference and details, see [Formatting Messages with ICU](https://unicode-org.github.io/icu/userguide/format_parse/messages/) and [Unicode Plural Rules](https://cldr.unicode.org/index/cldr-spec/plural-rules).
+
+## Comments
+
+Some lines are like this:
+```json
+  "@otherDirectoryDescription": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Pictures",
+        "description": "the name of a specific directory"
+      }
+    }
+  },
+```
+
+Blocks of lines starting with `@` __should not__ be translated. They are only in the English reference file, and they are removed from the translated files.
+
+This kind of block defines placeholders used in the translation of the associated key. It also sometimes provides additional context or usage examples, to help with the translation.
 
 # Terminology
 
@@ -62,7 +81,7 @@ The list of the apps installed on the user's device is called the `app inventory
 
 ### Aves
 
-`Aves` is the name of the app. This should not be replaced by `Gallery` or the like. Transliteration in a different script is fine (e.g. `아베스` in Hangul for Korean), translation is not.
+`Aves` is the name of the app. This __should not__ be replaced by `Gallery` or the like. Transliteration in a different script is fine (e.g. `아베스` in Hangul for Korean), translation is not.
 
 ### Owner
 
@@ -71,7 +90,7 @@ systems) and is unrelated to the way the item was created (downloaded, generated
 
 ### Raw
 
-`Raw` is a [format](https://en.wikipedia.org/wiki/Raw_image_format), and should be kept as `Raw`.
+`Raw` is a [format](https://en.wikipedia.org/wiki/Raw_image_format), and __must__ be kept as `Raw`.
 
 ### Time to Take Action
 
