@@ -44,7 +44,7 @@ Some languages do not need plural variations, some languages have more variation
 
 For reference and details, see [Formatting Messages with ICU](https://unicode-org.github.io/icu/userguide/format_parse/messages/) and [Unicode Plural Rules](https://cldr.unicode.org/index/cldr-spec/plural-rules).
 
-# Technical Terms
+# Terminology
 
 Some terms have a specific technical meaning or they already have an established usage and cannot be freely translated.
 
@@ -83,3 +83,7 @@ I'm no expert but I care about typography and try to follow recommended practice
 - capitalization: use title case for titles, etc.
 - spacing: space around punctuation and symbols vary by language. If you need an unbreakable space you can write `\u00A0`, e.g. `Pressez «\u00A0retour\u00A0»`.
 - quotation marks: [avoid straight quotes](https://practicaltypography.com/straight-and-curly-quotes.html), and use instead what would be used when publishing books in your language. No books around? [Wikipedia can help](https://en.wikipedia.org/wiki/Quotation_mark#Summary_table).
+
+# How to Submit Your Translation
+
+When you've completely translated the files listed in [What to Translate](#what-to-translate), and you double-checked the [Terminology](#terminology) and the [Typography](#typography) of your translation, you can open a PR or send the translated files by [email](mailto:gallery.aves@gmail.com).
