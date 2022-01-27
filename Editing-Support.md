@@ -2,6 +2,7 @@
 | ------------------- | ---- | ---- | ---- | ---- | ---- | ----- | --------------------------------------------------- |  --------------------------------------------------- |
 | 📅 Edit date        | ✅ E  | ✅ X | ✅ E | ✅ E  | ✅ E | ❌    | [#145](https://github.com/deckerst/aves/issues/145) | [#105](https://github.com/deckerst/aves/issues/105) |
 | ↪️ Edit orientation | ✅ E  | ❌   | ✅ E | ✅ E  | ✅ E | ❌    | [#145](https://github.com/deckerst/aves/issues/145) | [#105](https://github.com/deckerst/aves/issues/105) |
+| 🌐 Edit location    | ✅ E  | ❌   | ✅ E | ✅ E  | ✅ E | ❌    | [#145](https://github.com/deckerst/aves/issues/145) | [#105](https://github.com/deckerst/aves/issues/105) |
 | ⭐ Edit rating      | ✅ X  | ✅ X | ✅ X | ❌    | ❌   | ✅ X  | [#145](https://github.com/deckerst/aves/issues/145) | [#105](https://github.com/deckerst/aves/issues/105) |
 | 🏷️ Edit tags        | ✅ XI | ✅ X | ✅ X | ❌    | ❌   | ✅ XI | [#145](https://github.com/deckerst/aves/issues/145) | [#105](https://github.com/deckerst/aves/issues/105) |
 | Remove metadata     | ✅    | ❌   | ❌   | ❌    | ❌   | ✅    | [#145](https://github.com/deckerst/aves/issues/145) | [#105](https://github.com/deckerst/aves/issues/105) |
