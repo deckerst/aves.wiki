@@ -1,5 +1,7 @@
 Thanks for your interest in translating the app!
 
+Translations are now powered by [Weblate](https://hosted.weblate.org/engage/aves/), but for the nitty-gritty of file structure, pluralization, terminology, etc. see below.
+
 # What to Translate
 
 The reference files are in English. Words and sentences used in the app are in these files, which __must__ be translated:
@@ -111,5 +113,7 @@ I'm no expert but I care about typography and try to follow recommended practice
 - quotation marks: [avoid straight quotes](https://practicaltypography.com/straight-and-curly-quotes.html), and use instead what would be used when publishing books in your language. No books around? [Wikipedia can help](https://en.wikipedia.org/wiki/Quotation_mark#Summary_table).
 
 # How to Submit Your Translation
+
+Translations are now powered by [Weblate](https://hosted.weblate.org/engage/aves/), but if for some reason you cannot use that platform, you can submit your translation as follows.
 
 When you've completely translated the files listed in [What to Translate](#what-to-translate), and you double-checked the [Terminology](#terminology) and the [Typography](#typography) of your translation, you can open a PR or send the translated files by [email](mailto:gallery.aves@gmail.com).
