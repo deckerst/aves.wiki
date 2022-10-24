@@ -6,3 +6,6 @@ No. Aves is a gallery app, not a file manager app. The difference is important w
 
 ### Can Aves display media inside hidden folders?
 No. Media inside hidden folders is not publicly available media content. It can be accessed by file manager apps, but [Aves is not a file manager](#no-file-manager).
+
+### Can I change the size of thumbnails?
+Yes. Use the pinch-to-zoom gesture on a thumbnail.
