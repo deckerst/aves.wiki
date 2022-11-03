@@ -68,6 +68,15 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td>🧮 Stats</td>
+    <td>
+      <img src="https://PlayBadges.pavi2410.me/badge/downloads?id=deckers.thibault.aves" alt='Google Play downloads'/></br>
+      <img src="https://PlayBadges.pavi2410.me/badge/ratings?id=deckers.thibault.aves" alt='Google Play ratings'/>
+    </td>
+    <td/>
+    <td/>
+  </tr>
 </table>
 
 * <sup>1</sup>: [Humanitarian OSM](https://www.hotosm.org), [Stamen Toner](http://maps.stamen.com/toner), [Stamen Watercolor](http://maps.stamen.com/watercolor)
