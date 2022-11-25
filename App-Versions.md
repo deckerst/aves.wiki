@@ -5,15 +5,15 @@
     <th>Huawei</th>
     <th>Izzy</th>
     <th>Libre</th>
-   </tr> 
-   <tr>
+  </tr> 
+  <tr>
     <td>🪲 Error reporting</td>
     <td>✅ Crashlytics (optional)</td>
     <td>❌</td>
     <td>❌</td>
     <td>❌</td>
   </tr>
-   <tr>
+  <tr>
     <td>🗺️ Map layers</td>
     <td valign=top>
       <span>Default layer: Google Maps</span>
@@ -43,7 +43,14 @@
       </ul>
     </td>
   </tr>
-   <tr>
+  <tr>
+    <td>🌈 Bundled shaders</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>❌</td>
+    <td>❌</td>
+  </tr>
+  <tr>
     <td>📦 Packaging</td>
     <td valign=top><ul><li>APK for all ABI</li><li>App Bundle (AAB)</li></ul></td>
     <td valign=top><ul><li>APK for all ABI</li></ul></td>
@@ -57,8 +64,8 @@
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/get-it-on-github.png" alt='Get it on GitHub' width="200"/>
       </a>
     </td>
-</tr>
-<tr>
+  </tr>
+  <tr>
     <td align=center>
       <a href="https://play.google.com/store/apps/details?id=deckers.thibault.aves&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt='Get it on Google Play' width="200"/>
