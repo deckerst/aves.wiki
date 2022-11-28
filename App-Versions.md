@@ -55,7 +55,7 @@
     <td valign=top><ul><li>APK for all ABI</li><li>App Bundle (AAB)</li></ul></td>
     <td valign=top><ul><li>APK for all ABI</li></ul></td>
     <td valign=top><ul><li>APK per ABI</li></ul></td>
-    <td valign=top><ul><li>APK for all ABI</li></ul></td>
+    <td valign=top><ul><li>APK per ABI</li></ul></td>
   </tr>
   <tr>
     <td rowspan=2>🛍️ Distribution</td>
