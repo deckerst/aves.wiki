@@ -78,7 +78,7 @@
     <td colspan=4 align=center>
       <a href="https://github.com/deckerst/aves/releases/latest">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/get-it-on-github.png" alt='Get it on GitHub' width="200"/>
-      </a>
+      </a><br/><img alt="GitHub release (latest by date including pre-releases)" src="https://img.shields.io/github/v/release/deckerst/aves?include_prereleases&label=github">
     </td>
   </tr>
   <tr>
@@ -103,7 +103,11 @@
         <img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt='Get it on IzzyOnDroid' width="200"/>
       </a>
     </td>
-    <td/>
+    <td align=center>
+      <a href="https://f-droid.org/packages/YOUR.APP.ID">
+        <img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" width="200">
+      </a><br/><img alt="F-Droid (including pre-releases)" src="https://img.shields.io/f-droid/v/deckers.thibault.aves.libre?include_prereleases">
+    </td>
   </tr>
 </table>
 
