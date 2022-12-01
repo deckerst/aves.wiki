@@ -104,7 +104,7 @@
       </a>
     </td>
     <td align=center>
-      <a href="https://f-droid.org/packages/YOUR.APP.ID">
+      <a href="https://f-droid.org/packages/deckers.thibault.aves.libre">
         <img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" width="200">
       </a><br/><img alt="F-Droid (including pre-releases)" src="https://img.shields.io/f-droid/v/deckers.thibault.aves.libre?include_prereleases">
     </td>
