@@ -88,7 +88,7 @@
       </a><br/><img alt="Google Play version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-i025ydq2x41p.runkit.sh"><br/>
       <a href="https://galaxy.store/aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/samsung-galaxy-store-badge-english.png" alt='Get it on Samsung Galaxy Store' width="200"/>
-      </a><br/>
+      </a><br/><img alt="Samsung Galaxy Store version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-0oqq1jn2y311.runkit.sh"><br/>
       <a href="https://www.amazon.com/dp/B09XQHQQ72">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/amazon-appstore-badge-english-black.png" alt='Get it on Amazon Appstore' width="200"/>
       </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-ol5ekdy69zfz.runkit.sh">
