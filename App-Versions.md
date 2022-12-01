@@ -101,7 +101,7 @@
     <td align=center>
       <a href="https://apt.izzysoft.de/fdroid/index/apk/deckers.thibault.aves">
         <img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt='Get it on IzzyOnDroid' width="200"/>
-      </a>
+      </a><br/><img alt="Custom badge" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-09c47jdrvrfi.runkit.sh%2F">
     </td>
     <td align=center>
       <a href="https://f-droid.org/packages/deckers.thibault.aves.libre">
