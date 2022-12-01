@@ -85,13 +85,13 @@
     <td align=center>
       <a href="https://play.google.com/store/apps/details?id=deckers.thibault.aves&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt='Get it on Google Play' width="200"/>
-      </a><br/><img alt="Custom badge" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-i025ydq2x41p.runkit.sh"><br/>
+      </a><br/><img alt="Google Play version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-i025ydq2x41p.runkit.sh"><br/>
       <a href="https://galaxy.store/aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/samsung-galaxy-store-badge-english.png" alt='Get it on Samsung Galaxy Store' width="200"/>
       </a><br/>
       <a href="https://www.amazon.com/dp/B09XQHQQ72">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/amazon-appstore-badge-english-black.png" alt='Get it on Amazon Appstore' width="200"/>
-      </a>
+      </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-ol5ekdy69zfz.runkit.sh">
     </td>
     <td align=center>
       <a href="https://appgallery.huawei.com/app/C106014023">
@@ -101,7 +101,7 @@
     <td align=center>
       <a href="https://apt.izzysoft.de/fdroid/index/apk/deckers.thibault.aves">
         <img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt='Get it on IzzyOnDroid' width="200"/>
-      </a><br/><img alt="Custom badge" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-09c47jdrvrfi.runkit.sh%2F">
+      </a><br/><img alt="IzzyOnDroid version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-09c47jdrvrfi.runkit.sh%2F">
     </td>
     <td align=center>
       <a href="https://f-droid.org/packages/deckers.thibault.aves.libre">
