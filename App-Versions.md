@@ -96,7 +96,7 @@
     <td align=center>
       <a href="https://appgallery.huawei.com/app/C106014023">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/huawei-appgallery-badge-english-black.png" alt='Get it on Huawei AppGallery' width="200"/>
-      </a>
+      </a><br/><img alt="Huawei version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-cxwhhut3pbjm.runkit.sh%2F">
     </td>
     <td align=center>
       <a href="https://apt.izzysoft.de/fdroid/index/apk/deckers.thibault.aves">
