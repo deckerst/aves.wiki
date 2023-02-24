@@ -88,7 +88,10 @@
       </a><br/><img alt="Google Play version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-i025ydq2x41p.runkit.sh"><br/>
       <a href="https://www.amazon.com/dp/B09XQHQQ72">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/amazon-appstore-badge-english-black-cropped.png" alt='Get it on Amazon Appstore' width="200"/>
-      </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-ol5ekdy69zfz.runkit.sh">
+      </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-ol5ekdy69zfz.runkit.sh"><br/>
+      <a href="https://accrescent.app/app/deckers.thibault.aves">
+        <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/accrescent-badge-english-cropped.png" alt="Get it on Accrescent" width="200">
+      </a>
     </td>
     <td align=center>
       <a href="https://appgallery.huawei.com/app/C106014023">
