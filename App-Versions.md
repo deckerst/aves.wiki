@@ -91,17 +91,17 @@
       </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-ol5ekdy69zfz.runkit.sh"><br/>
       <a href="https://accrescent.app/app/deckers.thibault.aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/accrescent-badge-english-cropped.png" alt="Get it on Accrescent" width="200">
-      </a>
+      </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-wefz1u6u2r1c.runkit.sh">
     </td>
     <td align=center>
       <a href="https://appgallery.huawei.com/app/C106014023">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/huawei-appgallery-badge-english-black-cropped.png" alt='Get it on Huawei AppGallery' width="200"/>
-      </a><br/><img alt="Huawei version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-cxwhhut3pbjm.runkit.sh%2F">
+      </a><br/><img alt="Huawei version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-cxwhhut3pbjm.runkit.sh">
     </td>
     <td align=center>
       <a href="https://apt.izzysoft.de/fdroid/index/apk/deckers.thibault.aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/izzy-badge-english-cropped.png" alt='Get it on IzzyOnDroid' width="200"/>
-      </a><br/><img alt="IzzyOnDroid version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-09c47jdrvrfi.runkit.sh%2F">
+      </a><br/><img alt="IzzyOnDroid version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-09c47jdrvrfi.runkit.sh">
     </td>
     <td align=center>
       <a href="https://f-droid.org/packages/deckers.thibault.aves.libre">
