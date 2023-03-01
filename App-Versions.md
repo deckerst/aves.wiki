@@ -91,7 +91,7 @@
       </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-ol5ekdy69zfz.runkit.sh"><br/>
       <a href="https://accrescent.app/app/deckers.thibault.aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/accrescent-badge-english-cropped.png" alt="Get it on Accrescent" width="200">
-      </a><br/><img alt="Amazon Appstore version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-wefz1u6u2r1c.runkit.sh">
+      </a><br/><img alt="Accrescent version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-wefz1u6u2r1c.runkit.sh">
     </td>
     <td align=center>
       <a href="https://appgallery.huawei.com/app/C106014023">
