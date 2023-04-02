@@ -10,6 +10,16 @@ Requirements: free, no ads
 
 ➖ in-app purchases, beauty tools
 
+## [IMG.LY Photo & Video Editor](https://play.google.com/store/apps/details?id=com.photoeditorsdk.android.app)
+
+➕ good crop / markup
+
+➕ blur
+
+➖ no curves / obfuscation
+
+➖ buggy edit intent handling (but share intent works)
+
 ## [Google Photos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos)
 
 ➕ good crop / markup
