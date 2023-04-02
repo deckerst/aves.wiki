@@ -2,7 +2,7 @@ Requirements: free, no ads
 
 # Top tier
 
-## [B612](https://play.google.com/store/apps/details?id=com.linecorp.b612.android)
+## [B612 Camera & Photo/Video Editor](https://play.google.com/store/apps/details?id=com.linecorp.b612.android)
 
 ➕ good crop / markup / curves
 
