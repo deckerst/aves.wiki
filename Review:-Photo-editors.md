@@ -18,7 +18,9 @@ Requirements: free, no ads
 
 ➖ no curves / obfuscation
 
-➖ buggy edit intent handling (but share intent works)
+➖ bug: image loading fails via `edit` intent (but works via `share` intent)
+
+➖ bug: markup gets segmented after undo
 
 ## [Google Photos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos)
 
