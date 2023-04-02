@@ -1,0 +1,86 @@
+Requirements: free, no ads
+
+# Top tier
+
+## [B612](https://play.google.com/store/apps/details?id=com.linecorp.b612.android)
+
+➕ good crop / markup / curves
+
+➖ no obfuscation
+
+➖ in-app purchases, beauty tools
+
+## [Google Photos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos)
+
+➕ good crop / markup
+
+➖ no curves / obfuscation
+
+➖ no undo
+
+## [Snapseed](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed)
+
+➕ good controls, explicit undo stack
+
+➕ blur / expand tools
+
+➖ no markup / obfuscation
+
+➖ last update: Apr 14, 2020
+
+# Specialized
+
+## [PrivacyBlur](https://play.google.com/store/apps/details?id=de.mathema.privacyblur)
+
+➕ good obfuscation
+
+➖ no other tools
+
+➖ not declared as editor
+
+## [Mirror Lab](https://play.google.com/store/apps/details?id=com.ilixa.mirror)
+
+➕ original effects
+
+➖ no markup / curves / obfuscation
+
+➖ in-app purchases, limited output resolution
+
+## [Sketchbook](https://play.google.com/store/apps/details?id=com.adsk.sketchbook)
+
+➕ drawing tools
+
+➖ no other tools
+
+# Mediocre
+
+## [Pocket Paint](https://play.google.com/store/apps/details?id=org.catrobat.paintroid)
+
+➖ no arbitrary rotation / curves / obfuscation
+
+➖ segmented markup
+
+## [Simple Gallery Pro, F-Droid version](https://f-droid.org/packages/com.simplemobiletools.gallery.pro/)
+
+➖ no arbitrary rotation / curves / obfuscation
+
+➖ cannot pan/zoom during markup
+
+# Disqualified
+
+Requires account:
+* Canva
+* GoDaddy Studio: Graphic design
+* Lightroom Photo & Video editor
+* Photoshop Camera Photo Filters
+* Photoshop Express Filtre Photo
+
+Free trial only:
+* InstaSize
+* Lensa
+* PhotoRoom
+* Prequel
+
+Others:
+* Photo Editor by BeFunky (webview, not declared as editor)
+* LD Photo Editor (in-app purchases, no crop / markup / curves / obfuscation)
