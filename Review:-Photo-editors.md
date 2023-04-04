@@ -38,6 +38,8 @@ Requirements: free, no ads
 
 ➖ no markup / obfuscation
 
+➖ cannot pan/zoom during transform
+
 ➖ last update: Apr 14, 2020
 
 # Specialized
