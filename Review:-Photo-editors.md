@@ -6,7 +6,7 @@ Requirements: free, no ads
 
 ➕ good crop / markup / curves
 
-➖ no obfuscation
+➕ obfuscation via brush
 
 ➖ in-app purchases, beauty tools
 
