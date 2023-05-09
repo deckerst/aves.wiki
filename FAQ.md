@@ -10,6 +10,9 @@ No. Media inside hidden folders is not publicly available media content. It can 
 ### Can I change the size of thumbnails?
 Yes. Use the pinch-to-zoom gesture on a thumbnail.
 
+### What are the differences between `Aves` and `Aves Libre`?
+You can compare versions [here](https://github.com/deckerst/aves/wiki/App-Versions).
+
 ### How do I delete a tag?
 1) go to the `Tags` page,
 2) select the tag (with a long press),
