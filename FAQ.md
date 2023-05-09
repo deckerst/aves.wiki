@@ -9,3 +9,17 @@ No. Media inside hidden folders is not publicly available media content. It can 
 
 ### Can I change the size of thumbnails?
 Yes. Use the pinch-to-zoom gesture on a thumbnail.
+
+### How do I delete a tag?
+1) go to the `Tags` page,
+2) select the tag (with a long press),
+3) go to the top right `...` menu and select `Delete`.
+
+### How do I rename a tag?
+1) go to the `Tags` page,
+2) tap on the tag (you should now see all the items with that tag on the `Collection` page),
+3) select all the items,
+4) go to the top right `...` menu and select `Edit` > `Edit tags` (you should now see the tag editor),
+5) tap on the `X` next to the tag you want to rename,
+6) type in the text field the new tag and apply it,
+7) tap on the top right `Save` button (the check mark icon).
