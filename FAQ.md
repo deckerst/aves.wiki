@@ -26,3 +26,6 @@ You can compare versions [here](https://github.com/deckerst/aves/wiki/App-Versio
 5) tap on the `X` next to the tag you want to rename,
 6) type in the text field the new tag and apply it,
 7) tap on the top right `Save` button (the check mark icon).
+
+### What is `safe mode`?
+The safe mode is not useful to regular users. The shortcut to launch the app in safe mode is useful to debug issues related to cataloguing, which may crash the app in some cases. In safe mode, the app launches without cataloguing, so the user can open the app and export logs.
