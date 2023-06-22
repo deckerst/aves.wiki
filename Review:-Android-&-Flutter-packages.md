@@ -37,8 +37,8 @@ As of v2.1.1, backed by `ExoPlayer` & device codecs:
 
 ## brendan-duncan/image
 As of v2.1.19:
-* ❌ does not support TIFF with JPEG compression (issue #184)
-* ❌ TIFF tile decoding is not public (issue #258)
+* ❌ does not support TIFF with JPEG compression ([issue #184](https://github.com/brendan-duncan/image/issues/184))
+* ❌ TIFF tile decoding is not public ([issue #258](https://github.com/brendan-duncan/image/issues/258))
 
 ## dnfield/flutter_svg
 As of v0.22.0:
