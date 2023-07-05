@@ -29,3 +29,10 @@ You can compare versions [here](https://github.com/deckerst/aves/wiki/App-Versio
 
 ### What is `safe mode`?
 The safe mode is not useful to regular users. The shortcut to launch the app in safe mode is useful to debug issues related to cataloguing, which may crash the app in some cases. In safe mode, the app launches without cataloguing, so the user can open the app and export logs.
+
+### Why does Aves show thumbnails with a broken image symbol?
+When the app shows these broken thumbnails, it is either:
+1) media in a format that Aves cannot decode, or
+2) obsolete files that are no longer on storage but are still registered in the Android Media Store. This happens when an app does not move or delete files the proper way.
+
+For obsolete files, you can safely delete them in Aves, but to prevent this situation from happening again you should stop using the app that moved or deleted these files the wrong way.
