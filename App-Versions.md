@@ -111,6 +111,6 @@
   </tr>
 </table>
 
-* <sup>1</sup>: [Humanitarian OSM](https://www.hotosm.org), [Stamen Toner](http://maps.stamen.com/toner), [Stamen Watercolor](http://maps.stamen.com/watercolor)
+* <sup>1</sup>: [Humanitarian OSM](https://www.hotosm.org), [Stamen Watercolor](http://maps.stamen.com/watercolor)
 * <sup>2</sup>: if the Google Mobile Services are installed on the device
 * <sup>3</sup>: if the Huawei Mobile Services are installed on the device
