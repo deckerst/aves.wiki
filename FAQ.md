@@ -2,7 +2,7 @@
 
 Yes!
 
-### <a id="no-file-manager"></a>Is Aves a file manager?
+### Is Aves a file manager?
 
 No. Aves is a gallery app, not a file manager app. The difference is important when it comes to user permissions and how the app can access files. As a gallery app, Aves can only access media content that is publicly available on your device, and nothing else.
 
