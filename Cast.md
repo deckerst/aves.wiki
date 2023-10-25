@@ -35,17 +35,31 @@ Chromecast uses Google Cast.
 
 ## Service Discovery
 
-### [bonsoir](https://pub.dev/packages/bonsoir)
+### [bonsoir v3.0.0+1](https://pub.dev/packages/bonsoir)
 
 - network discovery/broadcast
 - active
 
-### [discomposed](https://pub.dev/packages/discomposed)
+### [discomposed v0.0.1-alpha03](https://pub.dev/packages/discomposed)
 
 - service discovery via SSDP, MDS, NSD, UPNP, N-UPNP
 - active, but private repo
+- need fork
+- works
 
-### [multicast_dns](https://pub.dev/packages/multicast_dns)
+### [multicast_dns v0.3.2+4](https://pub.dev/packages/multicast_dns)
 
 - service discovery over multicast DNS (mDNS), Bonjour, and Avahi
 - active, from flutter.dev
+
+### [upnp2 v3.0.11](https://pub.dev/packages/upnp2)
+
+- service discovery via UPnP
+- active
+- fails to find clients/services
+
+### [upnp_client v0.0.7](https://pub.dev/packages/upnp_client)
+
+- service discovery via UPnP
+- active
+- works
