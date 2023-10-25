@@ -40,3 +40,8 @@ Chromecast uses Google Cast.
 
 - service discovery over multicast DNS (mDNS), Bonjour, and Avahi
 - maintained
+
+## [discomposed](https://pub.dev/packages/discomposed)
+
+- service discovery via SSDP, MDS, NSD, UPNP, N-UPNP
+- active but private repo
