@@ -16,32 +16,36 @@ Chromecast uses Google Cast.
 
 # Flutter packages
 
-## [cast](https://pub.dev/packages/cast)
+## Casting
+
+### [cast](https://pub.dev/packages/cast)
 
 - based on `bonsoir`
 - unmaintained
 
-## [flutter_cast_video](https://pub.dev/packages/flutter_cast_video)
+### [dart_chromecast](https://pub.dev/packages/dart_chromecast)
 
 - Google Cast
 - unmaintained
 
-## [dart_chromecast](https://pub.dev/packages/dart_chromecast)
+### [flutter_cast_video](https://pub.dev/packages/flutter_cast_video)
 
 - Google Cast
 - unmaintained
 
-## [bonsoir](https://pub.dev/packages/bonsoir)
+## Service Discovery
+
+### [bonsoir](https://pub.dev/packages/bonsoir)
 
 - network discovery/broadcast
-- maintained
+- active
 
-## [multicast_dns](https://pub.dev/packages/multicast_dns)
-
-- service discovery over multicast DNS (mDNS), Bonjour, and Avahi
-- maintained
-
-## [discomposed](https://pub.dev/packages/discomposed)
+### [discomposed](https://pub.dev/packages/discomposed)
 
 - service discovery via SSDP, MDS, NSD, UPNP, N-UPNP
-- active but private repo
+- active, but private repo
+
+### [multicast_dns](https://pub.dev/packages/multicast_dns)
+
+- service discovery over multicast DNS (mDNS), Bonjour, and Avahi
+- active, from flutter.dev
