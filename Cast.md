@@ -26,6 +26,11 @@ Chromecast uses Google Cast.
 - Google Cast
 - unmaintained
 
+## [dart_chromecast](https://pub.dev/packages/dart_chromecast)
+
+- Google Cast
+- unmaintained
+
 ## [bonsoir](https://pub.dev/packages/bonsoir)
 
 - network discovery/broadcast
