@@ -63,3 +63,16 @@ Chromecast uses Google Cast.
 - service discovery via UPnP
 - active
 - works
+- full device info
+
+### [dlna v0.0.5](https://pub.dev/packages/dlna)
+
+- DLNA DMC library
+- unmaintained
+
+### [dlna_dart v0.0.8](https://pub.dev/packages/dlna_dart)
+
+- DLNA client
+- active
+- works
+- easy commands
