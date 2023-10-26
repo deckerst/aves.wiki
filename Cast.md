@@ -73,7 +73,7 @@ Chromecast uses Google Cast.
 
 | Active Packages                                                   | Works | Actions | Hosting |
 |-------------------------------------------------------------------|-------|---------|---------|
-| [discomposed v0.0.1-alpha03](https://pub.dev/packages/discomposed)| ✅    | ?        | ?      |
+| [discomposed v0.0.1-alpha03](https://pub.dev/packages/discomposed)| ✅    | ❌       | ❌      |
 | [upnp2 v3.0.11](https://pub.dev/packages/upnp2)                   | ❌    | ✅       | ✅      |
 | [upnp_client v0.0.7](https://pub.dev/packages/upnp_client)        | ✅    | ❌       | ❌      |
 | [dlna_dart v0.0.8](https://pub.dev/packages/dlna_dart)            | ✅    | ✅       | ❌      |
