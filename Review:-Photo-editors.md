@@ -40,8 +40,6 @@ Requirements: free, no ads
 
 ➖ cannot pan/zoom during transform
 
-➖ last update: Apr 14, 2020
-
 # Specialized
 
 ## [PrivacyBlur](https://play.google.com/store/apps/details?id=de.mathema.privacyblur)
