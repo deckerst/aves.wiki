@@ -28,8 +28,6 @@ Requirements: free, no ads
 
 ➖ no curves / obfuscation
 
-➖ no undo
-
 ## [Snapseed](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed)
 
 ➕ good controls, explicit undo stack
