@@ -51,3 +51,7 @@ When the app shows these broken thumbnails, it is either:
 2) obsolete files that are no longer on storage but are still registered in the Android Media Store. This happens when an app does not move or delete files the proper way.
 
 For obsolete files, you can safely delete them in Aves, but to prevent this situation from happening again you should stop using the app that moved or deleted these files the wrong way.
+
+### Any hidden feature?
+
+[Yes.](https://github.com/deckerst/aves/wiki/Search-Query-Syntax)
