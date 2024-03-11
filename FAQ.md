@@ -52,6 +52,16 @@ When the app shows these broken thumbnails, it is either:
 
 For obsolete files, you can safely delete them in Aves, but to prevent this situation from happening again you should stop using the app that moved or deleted these files the wrong way.
 
+### Why isn't my album in the `Albums` page?
+
+All folders containing images should appear in the `Albums` page. If an album is not listed, it may be because:
+- the folder does not contain images or videos,
+- the folder is hidden at the system level (its name starts with "."),
+- the folder content is excluded from media listing at the system level (it contains a file called ".nomedia"),
+- the folder content is excluded from your collection in Aves (see `Settings` > `Privacy` > `Hidden items`),
+- the media files inside the folder were not properly registered by the app that created them,
+- the folder is on an OTG external drive.
+
 ### Any hidden feature?
 
 [Yes.](https://github.com/deckerst/aves/wiki/Search-Query-Syntax)
