@@ -48,6 +48,26 @@ All folders containing images should appear in the `Albums` page. If an album is
 
 ## Tags
 
+### How do I add a tag to items?
+
+For individual items, you can do as follows:
+1) open the item in the viewer,
+2) go to its `Info` page,
+3) tap on the button with a tag icon (or go to the top right `...` menu and select `Edit tags`),
+4) in the text field enter your tag,
+5) tap the top right button with a check mark to save.
+
+To quickly add one of the most recently used tags:
+1) long press on the tag button,
+2) drag your finger to the tag,
+3) release.
+
+For multiple items, you can do as follows:
+1) select the items (with a long press),
+2) go to the top right `...` menu and select `Edit` > `Edit tags`.
+3) in the text field enter your tag,
+4) tap the top right button with a check mark to save.
+
 ### How do I delete a tag?
 
 1) go to the `Tags` page,
