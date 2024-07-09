@@ -2,7 +2,6 @@
   <tr>
     <th>App<br/>Version</th>
     <th>Play</th>
-    <th>Huawei</th>
     <th>Izzy</th>
     <th>Libre</th>
   </tr> 
@@ -11,11 +10,9 @@
     <td>✅ Crashlytics<br/>(optional)</td>
     <td>❌</td>
     <td>❌</td>
-    <td>❌</td>
   </tr>
   <tr>
     <th>🌈<br/>Bundled<br/>shaders</th>
-    <td>✅</td>
     <td>✅</td>
     <td>❌</td>
     <td>❌</td>
@@ -31,17 +28,6 @@
       <ul>
         <li>Base layers<sup>1</sup></li>
         <li>Google Maps<sup>2</sup></li>
-      </ul>
-    </td>
-    <td valign=top>
-      <p>Default:</p>
-      <ul>
-        <li>Petal Maps<sup>3</sup></li>
-      </ul>
-      <p>Options:</p>
-      <ul>
-        <li>Base layers<sup>1</sup></li>
-        <li>Petal Maps<sup>3</sup></li>
       </ul>
     </td>
     <td valign=top>
@@ -69,7 +55,6 @@
   <tr>
     <th>📦<br/>Packaging</th>
     <td valign=top><ul><li>APK for all ABI</li><li>App Bundle (AAB)</li></ul></td>
-    <td valign=top><ul><li>APK for all ABI</li></ul></td>
     <td valign=top><ul><li>APK per ABI</li></ul></td>
     <td valign=top><ul><li>APK per ABI</li></ul></td>
   </tr>
@@ -91,11 +76,6 @@
       </a><br/><img alt="Accrescent version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-wefz1u6u2r1c.runkit.sh"><br/>
     </td>
     <td align=center>
-      <a href="https://appgallery.huawei.com/app/C106014023">
-        <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/huawei-appgallery-badge-english-black-cropped.png" alt='Get it on Huawei AppGallery' width="200"/>
-      </a><br/><img alt="Huawei version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-cxwhhut3pbjm.runkit.sh">
-    </td>
-    <td align=center>
       <a href="https://apt.izzysoft.de/fdroid/index/apk/deckers.thibault.aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/izzy-badge-english-cropped.png" alt='Get it on IzzyOnDroid' width="200"/>
       </a><br/><img alt="IzzyOnDroid version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-09c47jdrvrfi.runkit.sh">
@@ -110,4 +90,3 @@
 
 * <sup>1</sup>: [Humanitarian OSM](https://www.hotosm.org), [Stamen Watercolor](http://maps.stamen.com/watercolor)
 * <sup>2</sup>: if the Google Mobile Services are installed on the device
-* <sup>3</sup>: if the Huawei Mobile Services are installed on the device
