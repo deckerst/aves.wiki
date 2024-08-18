@@ -83,7 +83,10 @@
     <td align=center>
       <a href="https://f-droid.org/packages/deckers.thibault.aves.libre">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/f-droid-badge-english-cropped.png" alt="Get it on F-Droid" width="200">
-      </a><br/><img alt="F-Droid (including pre-releases)" src="https://img.shields.io/f-droid/v/deckers.thibault.aves.libre?include_prereleases">
+      </a><br/><img alt="F-Droid (including pre-releases)" src="https://img.shields.io/f-droid/v/deckers.thibault.aves.libre?include_prereleases"><br/>
+<a href="https://accrescent.app/app/deckers.thibault.aves.libre">
+<img src="https://raw.githubusercontent.com/deckerst/common/main/assets/accrescent-badge-english-cropped.png" alt="Get it on Accrescent" width="200">
+</a><br/><img alt="" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fimg.shields.io%2Fendpoint%3Furl%3Dhttps%253A%252F%252Funtitled-wefz1u6u2r1c.runkit.sh"><br/>
     </td>
   </tr>
 </table>
