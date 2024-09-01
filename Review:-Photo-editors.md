@@ -10,6 +10,8 @@ Requirements: free, no ads
 
 ➖ in-app purchases, beauty tools
 
+➖ exit ad (but the app does not declare ads on Play Store)
+
 ## [IMG.LY Photo & Video Editor](https://play.google.com/store/apps/details?id=com.photoeditorsdk.android.app)
 
 ➕ good crop / markup
