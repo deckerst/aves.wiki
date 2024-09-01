@@ -2,16 +2,6 @@ Requirements: free, no ads
 
 # Top tier
 
-## [B612 Camera & Photo/Video Editor](https://play.google.com/store/apps/details?id=com.linecorp.b612.android)
-
-➕ good crop / markup / curves
-
-➕ obfuscation via brush
-
-➖ in-app purchases, beauty tools
-
-➖ exit ad (but the app does not declare ads on Play Store)
-
 ## [IMG.LY Photo & Video Editor](https://play.google.com/store/apps/details?id=com.photoeditorsdk.android.app)
 
 ➕ good crop / markup
@@ -47,6 +37,16 @@ Requirements: free, no ads
 ➖ cannot pan/zoom during transform
 
 ➖ resolution is reduced for large images (e.g. panorama)
+
+## [B612 Camera & Photo/Video Editor](https://play.google.com/store/apps/details?id=com.linecorp.b612.android)
+
+➕ good crop / markup / curves
+
+➕ obfuscation via brush
+
+➖ in-app purchases, beauty tools
+
+➖ exit ad (but the app does not declare ads on Play Store)
 
 # Specialized
 
