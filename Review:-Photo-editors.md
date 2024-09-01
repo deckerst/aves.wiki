@@ -16,7 +16,11 @@ Requirements: free, no ads
 
 ➕ blur
 
+➕ keep original resolution
+
 ➖ no curves / obfuscation
+
+➖ GPS metadata is not preserved
 
 ➖ bug: image loading fails via `edit` intent (but works via `share` intent)
 
@@ -28,6 +32,8 @@ Requirements: free, no ads
 
 ➖ no curves / obfuscation
 
+➖ resolution is heavily reduced for large images (e.g. panorama)
+
 ## [Snapseed](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed)
 
 ➕ good controls, explicit undo stack
@@ -37,6 +43,8 @@ Requirements: free, no ads
 ➖ no markup / obfuscation
 
 ➖ cannot pan/zoom during transform
+
+➖ resolution is reduced for large images (e.g. panorama)
 
 # Specialized
 
