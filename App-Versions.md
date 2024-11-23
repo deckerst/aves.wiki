@@ -63,14 +63,15 @@
     <td colspan=4 align=center>
       <a href="https://github.com/deckerst/aves/releases/latest">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/github-badge-english-cropped.png" alt='Get it on GitHub' width="200"/>
-      </a><br/><img alt="GitHub release (latest by date including pre-releases)" src="https://img.shields.io/github/v/release/deckerst/aves?include_prereleases&label=github">
+      </a><br/><img alt="GitHub release (latest by date including pre-releases)" src="https://img.shields.io/github/v/release/deckerst/aves?include_prereleases&label=GitHub&logo=github">
     </td>
   </tr>
   <tr>
     <td align=center>
       <a href="https://play.google.com/store/apps/details?id=deckers.thibault.aves&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/google-play-store-badge-english-cropped.png" alt='Get it on Google Play' width="200"/>
-      </a><br/><img alt="Google Play version" src="https://img.shields.io/endpoint?color=blue&logo=google-play&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Ddeckers.thibault.aves%26gl%3DUS%26hl%3Den%26l%3Dplay%26m%3D%24version"><br/>
+      </a><br/><img alt="Google Play version" src="https://img.shields.io/endpoint?color=blue&logo=google-play&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Ddeckers.thibault.aves%26gl%3DUS%26hl%3Den%26l%3DPlay%26m%3D%24version"><br/>
+      <br/>
       <a href="https://accrescent.app/app/deckers.thibault.aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/accrescent-badge-english-cropped.png" alt="Get it on Accrescent" width="200">
       </a><br/>
@@ -83,10 +84,11 @@
     <td align=center>
       <a href="https://f-droid.org/packages/deckers.thibault.aves.libre">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/f-droid-badge-english-cropped.png" alt="Get it on F-Droid" width="200">
-      </a><br/><img alt="F-Droid (including pre-releases)" src="https://img.shields.io/f-droid/v/deckers.thibault.aves.libre?logo=f-droid&include_prereleases"><br/>
-<a href="https://accrescent.app/app/deckers.thibault.aves.libre">
-<img src="https://raw.githubusercontent.com/deckerst/common/main/assets/accrescent-badge-english-cropped.png" alt="Get it on Accrescent" width="200">
-</a><br/>
+      </a><br/><img alt="F-Droid (including pre-releases)" src="https://img.shields.io/f-droid/v/deckers.thibault.aves.libre?logo=f-droid&label=F-Droid&include_prereleases"><br/>
+      <br/>
+      <a href="https://accrescent.app/app/deckers.thibault.aves.libre">
+        <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/accrescent-badge-english-cropped.png" alt="Get it on Accrescent" width="200">
+      </a><br/>
     </td>
   </tr>
 </table>
