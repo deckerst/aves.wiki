@@ -78,7 +78,7 @@
     <td align=center>
       <a href="https://apt.izzysoft.de/fdroid/index/apk/deckers.thibault.aves">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/izzy-badge-english-cropped.png" alt='Get it on IzzyOnDroid' width="200"/>
-      </a><br/><img alt="IzzyOnDroid version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Funtitled-09c47jdrvrfi.runkit.sh">
+      </a><br/><img alt="IzzyOnDroid version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fapt.izzysoft.de%2Ffdroid%2Fapi%2Fv1%2Fshield%2Fdeckers.thibault.aves">
     </td>
     <td align=center>
       <a href="https://f-droid.org/packages/deckers.thibault.aves.libre">
