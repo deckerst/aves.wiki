@@ -1,5 +1,8 @@
 # Video
 
+## wang-bin/fvp
+As of v0.28.0, backed by FFmpeg. Package license is BSD-3, but it depends on `wang-bin/mdk-sdk` (custom usage dependent license), which depends on `wang-bin/mdk` (private repo).
+
 ## befovy/fijkplayer
 As of v0.8.7, backed by `befovy/ijkplayer` & `befovy/FFmpeg ff4.0--ijk0.8.25--20200627--926`:
 * ✔️ support content URIs
