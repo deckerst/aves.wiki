@@ -3,9 +3,9 @@
 | 📅 Edit date              | ✅ E   | ✅ X | ✅ E  | ✅ E  | ❌    | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
 | ↪️ Edit orientation       | ✅ E   | ❌   | ✅ E  | ✅ E  | ❌    | [#145](https://github.com/deckerst/aves/issues/145) | ✅ M |
 | 🌐 Edit location          | ✅ E   | ❌   | ✅ E  | ✅ E  | ❌    | [#145](https://github.com/deckerst/aves/issues/145) | ✅ M |
-| 📝 Edit title/description | ✅ EXI | ✅ X | ✅ EX | ❌    | ✅ XI | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
-| ⭐ Edit rating            | ✅ X   | ✅ X | ✅ X  | ❌    | ✅ X  | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
-| 🏷️ Edit tags              | ✅ XI  | ✅ X | ✅ X  | ❌    | ✅ XI | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
+| 📝 Edit title/description | ✅ EXI | ✅ X | ✅ EX | [#1405](https://github.com/deckerst/aves/issues/1405) | ✅ XI | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
+| ⭐ Edit rating            | ✅ X   | ✅ X | ✅ X  | [#1405](https://github.com/deckerst/aves/issues/1405) | ✅ X  | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
+| 🏷️ Edit tags              | ✅ XI  | ✅ X | ✅ X  | [#1405](https://github.com/deckerst/aves/issues/1405) | ✅ XI | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
 | Remove metadata           | ✅     | ❌   | ❌    | ❌    | ✅    | [#145](https://github.com/deckerst/aves/issues/145) | ❌   |
 
 * E: Exif (create/modify)
