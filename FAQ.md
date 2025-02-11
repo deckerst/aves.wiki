@@ -18,10 +18,6 @@ Normally, when users install and launch the app for the very first time, shaders
 
 If the bundled shaders are incompatible with the user's device, it shouldn't matter, in theory. In practice, it can prevent launch in rare edge cases. Also, bundled shaders raise issues for people using hardened memory allocation for extra security (e.g. with GrapheneOS).
 
-### What is `safe mode`?
-
-The safe mode is not useful to regular users. The shortcut to launch the app in safe mode is useful to debug issues related to cataloguing, which may crash the app in some cases. In safe mode, the app launches without cataloguing, so the user can open the app and export logs.
-
 ## Collection
 
 ### Can Aves display media inside hidden folders?
