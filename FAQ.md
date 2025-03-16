@@ -90,6 +90,16 @@ Yes. Use the pinch-to-zoom gesture on a thumbnail.
 
 Yes. Enable `Settings` > `Video` > `Controls` > `Buttons` > `Open with other player`.
 
+### Why are some items tagged with the wrong country?
+
+When an item has GPS coordinates, they are interpreted by Aves in 2 steps:
+1) the first step is fast and does not require local geocoding services, but it is approximate and yields just a country ID (e.g. "PRT").
+2) the second step takes more time and requires a geocoding service on the device (typically the Google Mobile Services), but it yields a full address with the country name (e.g. "Portugal"), region, city, etc.
+
+Without geocoding services installed on the device, Aves can only provide approximate country identification (which is often inaccurate near borders).
+
+If you need more precise geocoding, you should either enable the Google Mobile Services, or install something like [microG](https://microg.org/). Geocoding backend itself can be provided by [Nominatim](https://nominatim.org/).
+
 ### Any hidden feature?
 
 [Yes.](https://github.com/deckerst/aves/wiki/Search-Query-Syntax)
