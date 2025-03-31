@@ -14,14 +14,19 @@ If you have used that version, even once, you're affected.
 
 # Solutions and mitigating actions
 
-If you **don't use vaults** and have **nothing important in the recycle bin**:
+~~If you **don't use vaults** and have **nothing important in the recycle bin**:~~
 
-1) Upgrade to Aves v1.12.5 or later,
-2) reset the app data.
+1) ~~Upgrade to Aves v1.12.5 or later,~~
+2) ~~reset the app data.~~
 
-If you **use vaults** or have **something important in the recycle bin**:
+~~If you **use vaults** or have **something important in the recycle bin**:~~
 
-1) Upgrade to Aves v1.12.5 or later,
-2) in the `Collection` page, select your whole collection, then in the top right menu select `Rescan`,
-3) if you use favourites and have exported them in the past, import them via the `Settings` page top right menu,
-4) if you customize covers and have exported them in the past, import them via the `Settings` page top right menu.
+1) ~~Upgrade to Aves v1.12.5 or later,~~
+2) ~~in the `Collection` page, select your whole collection, then in the top right menu select `Rescan`,~~
+3) ~~if you use favourites and have exported them in the past, import them via the `Settings` page top right menu,~~
+4) ~~if you customize covers and have exported them in the past, import them via the `Settings` page top right menu.~~
+
+Edit 2025/03/31:
+1) Upgrade to Aves v1.12.8 or later,
+2) if you use favourites and have exported them in the past, import them via the `Settings` page top right menu,
+3) if you customize covers and have exported them in the past, import them via the `Settings` page top right menu.
