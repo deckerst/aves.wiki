@@ -6,6 +6,7 @@ It goes like this:
 ```
 
 Fields (case insensitive):
+- `EXT`: file name extension, e.g. `png`
 - `ID`: media content id in the Android Media Store, e.g. `187683`
 - `YEAR`: media main date year, e.g. `2049`
 - `MONTH`: media main date month as a number, e.g. `9` (for September)
@@ -23,3 +24,4 @@ Examples:
 - `size>50m`
 - `width=1080`
 - `year<1990`
+- `ext=jpg`
