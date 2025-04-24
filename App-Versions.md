@@ -12,6 +12,12 @@
     <td>❌</td>
   </tr>
   <tr>
+    <th>🌈<br/>Bundled<br/>shaders</th>
+    <td>✅</td>
+    <td>❌</td>
+    <td>❌</td>
+  </tr>
+  <tr>
     <th>🗺️<br/>Map<br/>layers</th>
     <td valign=top>
       <p>Default:</p>
