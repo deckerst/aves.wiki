@@ -1,4 +1,6 @@
-# Stadia
+[Get inspired](https://openwhatevermap.xyz)
+
+# [Stadia Maps](https://stadiamaps.com/)
 
 ## Alidade Smooth
 * URL: https://tiles.stadiamaps.com/tiles/alidade_smooth/{z}/{x}/{y}{r}.png?api_key=<API_KEY>
@@ -9,14 +11,22 @@
 ## Stamen Toner
 * URL: https://tiles.stadiamaps.com/tiles/stamen_toner/{z}/{x}/{y}{r}.png?api_key=<API_KEY>
 
-# 天地图
+# [Thunderforest](https://www.thunderforest.com/)
+
+## Landscape
+* URL: https://tile.thunderforest.com/landscape/{z}/{x}/{y}.png?apikey=<API_KEY>
+
+## Spinal Map
+* URL: https://tile.thunderforest.com/spinal-map/{z}/{x}/{y}.png?apikey=<API_KEY>
+
+# [天地图](https://www.tianditu.gov.cn/)
 
 ## 天地图矢量图
 * URL: https://{s}.tianditu.gov.cn/vec_w/wmts?service=wmts&request=GetTile&version=1.0.0&layer=vec&style=default&format=tiles&TileMatrixSet=w&TileCol={x}&TileRow={y}&TileMatrix={z}&tk=<API_KEY>
 * Subdomains: t0,t1,t2,t3,t4,t5,t6,t7
-* User-Agent: 'Mozilla'
+* User-Agent: Mozilla
 
 ## 天地图遥感图
 * URL: https://{s}.tianditu.gov.cn/img_w/wmts?service=wmts&request=GetTile&version=1.0.0&layer=img&style=default&format=tiles&TileMatrixSet=w&TileCol={x}&TileRow={y}&TileMatrix={z}&tk=<API_KEY>
 * Subdomains: t0,t1,t2,t3,t4,t5,t6,t7
-* User-Agent: 'Mozilla'
+* User-Agent: Mozilla
