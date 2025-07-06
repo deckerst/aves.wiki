@@ -22,11 +22,17 @@
 # [天地图](https://www.tianditu.gov.cn/)
 
 ## 天地图矢量图
-* URL: https://{s}.tianditu.gov.cn/vec_w/wmts?service=wmts&request=GetTile&version=1.0.0&layer=vec&style=default&format=tiles&TileMatrixSet=w&TileCol={x}&TileRow={y}&TileMatrix={z}&tk=<API_KEY>
-* Subdomains: t0,t1,t2,t3,t4,t5,t6,t7
+* URL: https://t{s}.tianditu.gov.cn/vec_w/wmts?service=wmts&request=GetTile&version=1.0.0&layer=vec&style=default&format=tiles&TileMatrixSet=w&TileCol={x}&TileRow={y}&TileMatrix={z}&tk=<API_KEY>
+* Subdomains: 0,1,2,3,4,5,6,7
 * User-Agent: Mozilla
 
 ## 天地图遥感图
-* URL: https://{s}.tianditu.gov.cn/img_w/wmts?service=wmts&request=GetTile&version=1.0.0&layer=img&style=default&format=tiles&TileMatrixSet=w&TileCol={x}&TileRow={y}&TileMatrix={z}&tk=<API_KEY>
-* Subdomains: t0,t1,t2,t3,t4,t5,t6,t7
+* URL: https://t{s}.tianditu.gov.cn/img_w/wmts?service=wmts&request=GetTile&version=1.0.0&layer=img&style=default&format=tiles&TileMatrixSet=w&TileCol={x}&TileRow={y}&TileMatrix={z}&tk=<API_KEY>
+* Subdomains: 0,1,2,3,4,5,6,7
 * User-Agent: Mozilla
+
+# 高德地图
+
+## 为矢量图（含路网、含注记）
+* URL: http://wprd0{s}.is.autonavi.com/appmaptile?x={x}&y={y}&z={z}&lang=zh_cn&size=1&scl=1&style=7
+* Subdomains: 1,2,3,4
