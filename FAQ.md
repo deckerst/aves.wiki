@@ -32,6 +32,8 @@ When the app shows these broken thumbnails, it is either:
 
 For obsolete files, you can safely delete them in Aves, but to prevent this situation from happening again you should stop using the other app that moved or deleted these files the wrong way.
 
+## Albums
+
 ### Why isn't my album in the `Albums` page?
 
 All folders containing images should appear in the `Albums` page. If an album is not listed, it may be because:
@@ -41,6 +43,16 @@ All folders containing images should appear in the `Albums` page. If an album is
 - the folder content is excluded from your collection in Aves (see `Settings` > `Privacy` > `Hidden items`),
 - the media files inside the folder were not properly registered by the app that created them,
 - the folder is on an OTG external drive.
+
+### What are dynamic albums?
+
+Dynamic albums are albums composed of media items matching a custom filter set, contrary to regular albums which are composed of media items in a specific storage folder. Dynamic albums are sometimes called "Smart albums" in other apps.
+
+### How to create a dynamic albums?
+
+1) refine your collection with one or more filters in the Collection page,
+2) go to the top right `...` menu and select `Add dynamic album`,
+3) enter the album name and tap `Create`.
 
 ## Tags
 
