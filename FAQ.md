@@ -50,7 +50,7 @@ Dynamic albums are albums composed of media items matching a custom filter set, 
 
 ### How do I create a dynamic album?
 
-1) refine your collection with one or more filters in the Collection page,
+1) refine your collection with one or more filters in the `Collection` page,
 2) go to the top right `...` menu and select `Add dynamic album`,
 3) enter the album name and tap `Create`.
 
@@ -104,7 +104,7 @@ For multiple items, you can do as follows:
 ### Can I add custom map styles?
 
 Yes, for raster tile providers:
-1) go to the map page,
+1) go to the `Map` page,
 2) tap the `Select map style` button in the top right corner,
 3) tap the `Add style` button,
 4) fill the `Name` and `URL` fields. The URL is a template with the typical placeholders:
