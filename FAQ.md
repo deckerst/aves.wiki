@@ -48,7 +48,7 @@ All folders containing images should appear in the `Albums` page. If an album is
 
 Dynamic albums are albums composed of media items matching a custom filter set, contrary to regular albums which are composed of media items in a specific storage folder. Dynamic albums are sometimes called "Smart albums" in other apps.
 
-### How to create a dynamic albums?
+### How do I create a dynamic album?
 
 1) refine your collection with one or more filters in the Collection page,
 2) go to the top right `...` menu and select `Add dynamic album`,
