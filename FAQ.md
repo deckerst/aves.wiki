@@ -80,6 +80,22 @@ For multiple items, you can do as follows:
 6) type in the text field the new tag and apply it,
 7) tap on the top right `Save` button (the check mark icon).
 
+## Map
+
+### Can I add custom map styles?
+
+Yes, for raster tile providers:
+1) go to the map page,
+2) tap the `Select map style` button in the top right corner,
+3) tap the `Add style` button,
+4) fill the `Name` and `URL` fields. The URL is a template with the typical placeholders:
+- `{x}` and `{y}`: tile coordinates,
+- `{z}`: zoom level,
+- `{s}`: subdomains (optional, `"a, b, c"` by default)
+- `{r}`: retina mode (optional)
+
+[Here are some examples.](https://github.com/deckerst/aves/wiki/Custom-maps)
+
 ## Misc
 
 ### Can I change the size of thumbnails?
