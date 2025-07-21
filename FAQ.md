@@ -54,6 +54,13 @@ Dynamic albums are albums composed of media items matching a custom filter set, 
 2) go to the top right `...` menu and select `Add dynamic album`,
 3) enter the album name and tap `Create`.
 
+### How can I see which filters are used by a dynamic album?
+
+1) go to the `Albums` page,
+2) tap on the dynamic album,
+3) in the `Collection` page, long press on the dynamic album filter,
+4) select `Split` in the context menu.
+
 ## Tags
 
 ### How do I add a tag to items?
