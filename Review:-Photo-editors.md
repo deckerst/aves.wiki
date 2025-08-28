@@ -80,7 +80,7 @@ Requirements: free, no ads
 
 ➖ segmented markup
 
-## [Simple Gallery Pro, F-Droid version](https://f-droid.org/packages/com.simplemobiletools.gallery.pro/)
+## Simple Gallery Pro, F-Droid version (obsolete, forked as Fossify Gallery)
 
 ➖ no arbitrary rotation / curves / obfuscation
 
