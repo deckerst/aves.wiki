@@ -1,3 +1,5 @@
+## Field Search
+
 Search queries allow some simple syntax beyond title search. It can be used from the `Search` page or when using the `title filter` in the `Collection` page.
 
 It goes like this:
@@ -25,3 +27,13 @@ Examples:
 - `width=1080`
 - `year<1990`
 - `ext=jpg`
+
+## Regular Expressions
+
+Search queries allow filtering titles matching a regular expression, like this:
+```
+/your regex/
+```
+
+Examples:
+- `/^\[[^\]]+].*?\((19|20)\d{2}\)/`
