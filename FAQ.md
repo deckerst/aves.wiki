@@ -18,6 +18,20 @@ Normally, when users install and launch the app for the very first time, shaders
 
 If the bundled shaders are incompatible with the user's device, it shouldn't matter, in theory. In practice, it can prevent launch in rare edge cases. Also, bundled shaders raise issues for people using hardened memory allocation for extra security (e.g. with GrapheneOS).
 
+## Metadata
+
+### What's in a date?
+
+> A rose by any other date would not be sorted as well
+
+A media item can have many dates: `Exif date`, `Exif original date`, `Exif digitized date`, `file created date`, `file modified date`, other dates in XMP, video streams, etc.
+
+In general Aves prefers well declared metadata, and falls back to file properties only when metadata is missing, because file properties are easily lost and semantically weak. Also, [Aves is not a file manager](#is-aves-a-file-manager), so it does not have low-level access to files, and their properties like the `file modified date` is not under control. File properties may change when renaming or moving media items, for example.
+
+You can check whether your media items have a metadata date by opening one in Aves, checking its `Info` page, looking for dates in Exif, XMP, etc.
+
+When handling media items that lack a metadata date, Aves will suggest to "save item dates before proceeding". This will save the current `file modified date` as a metadata date (Exif or whatever is supported by the media format) before other modifications.
+
 ## Collection
 
 ### Can Aves display media inside hidden folders?
