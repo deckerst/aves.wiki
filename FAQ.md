@@ -22,7 +22,7 @@ If the bundled shaders are incompatible with the user's device, it shouldn't mat
 
 ### Can Aves display media inside hidden folders?
 
-No. Media inside hidden folders is not publicly available media content. It can be accessed by file manager apps, but [Aves is not a file manager](#no-file-manager).
+No. Media inside hidden folders is not publicly available media content. It can be accessed by file manager apps, but [Aves is not a file manager](#is-aves-a-file-manager).
 
 ### Why does the app show thumbnails with a broken image symbol?
 
