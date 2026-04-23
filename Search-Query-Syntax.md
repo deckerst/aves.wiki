@@ -37,3 +37,4 @@ Search queries allow filtering titles matching a regular expression, like this:
 
 Examples:
 - `/^\[[^\]]+].*?\((19|20)\d{2}\)/`
+- /(party|birthday)/ would match names like "20221209 my friend birthday" and "Christmas party in Seoul"
