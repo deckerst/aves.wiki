@@ -63,7 +63,11 @@
     <td colspan=4 align=center>
       <a href="https://github.com/deckerst/aves/releases/latest">
         <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/github-badge-english-cropped.png" alt='Get it on GitHub' width="200"/>
-      </a><br/><img alt="GitHub release (latest by date including pre-releases)" src="https://img.shields.io/github/v/release/deckerst/aves?include_prereleases&label=GitHub&logo=github">
+      </a><br/><img alt="GitHub release (latest by date including pre-releases)" src="https://img.shields.io/github/v/release/deckerst/aves?include_prereleases&label=GitHub&logo=github"><br/>
+      <br/>
+      <a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/deckerst/aves">
+        <img src="https://raw.githubusercontent.com/deckerst/common/main/assets/obtainium-badge-english-cropped.png" alt="Get it on Obtainium" width="200">
+      </a><br/>
     </td>
   </tr>
   <tr>
