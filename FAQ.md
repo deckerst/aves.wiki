@@ -38,6 +38,17 @@ When handling media items that lack a metadata date, Aves will suggest to "save 
 
 No. Media inside hidden folders is not publicly available media content. It can be accessed by file manager apps, but [Aves is not a file manager](#is-aves-a-file-manager).
 
+### How to hide media in Aves?
+
+"Hiding" in Aves means that the hidden media are not shown within the app, but they are still visible to other apps that have access to the device storage. This kind of hiding is different from [hiding at the OS level](#can-aves-display-media-inside-hidden-folders). This is also different from using vaults, which not only hide media by default in Aves but also make them inaccessible outside Aves.
+
+Aves leverages filters to hide media. So users can hide items by tag, by rating, by path, by day of the week, etc. To hide media, there are several ways:
+- on the `Albums` page (and similar pages like `Tags` and `Countries`), select albums with a long press, then in the top right menu select `Hide`,
+- on the `Explorer` page, browse to a specific path, then in the top right menu select `Hide`,
+- on various pages (like `Search`, `Info` and `Stats`), you can long press on filter chips and select `Hide`.
+
+Users can review the filters that are currently used to hide media via `Settings` > `Privacy` > `Hidden items`.
+
 ### Why does the app show thumbnails with a broken image symbol?
 
 When the app shows these broken thumbnails, it is either:
