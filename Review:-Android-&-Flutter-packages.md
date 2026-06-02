@@ -38,12 +38,12 @@ As of v2.1.1, backed by `ExoPlayer` & device codecs:
 
 # Image
 
-## brendan-duncan/image
+## [brendan-duncan/image](https://github.com/brendan-duncan/image)
 As of v2.1.19:
 * ❌ does not support TIFF with JPEG compression ([issue #184](https://github.com/brendan-duncan/image/issues/184))
 * ❌ TIFF tile decoding is not public ([issue #258](https://github.com/brendan-duncan/image/issues/258))
 
-## dnfield/flutter_svg
+## [dnfield/flutter_svg](https://github.com/dnfield/flutter_svg)
 As of v0.22.0:
 * ✔️ Dart-native rendering
 * ❌ CSS support out of scope ([issue #105](https://github.com/dnfield/flutter_svg/issues/105), etc.)
@@ -53,7 +53,7 @@ As of v0.22.0:
 
 # Exif
 
-## drewnoakes/metadata-extractor
+## [drewnoakes/metadata-extractor](https://github.com/drewnoakes/metadata-extractor)
 As of v2.16.0:
 * ✔️ license: Apache License 2.0
 * ✔️ language: JVM-friendly
@@ -61,7 +61,7 @@ As of v2.16.0:
 * ✔️ structured tags
 * ❌ writing not supported
 
-## AndroidX ExifInterface
+## [AndroidX ExifInterface](https://github.com/androidx/androidx/tree/androidx-main/exifinterface/exifinterface)
 As of v1.3.3:
 * ✔️ license: Apache License 2.0
 * ✔️ language: JVM-friendly
@@ -69,7 +69,7 @@ As of v1.3.3:
 * ❌ write XMP along existing XMP instead of overwriting
 * ❌ unstructured tags (i.e. flatten the same tag used in different blocks)
 
-## dragon66/pixymeta-android
+## [dragon66/pixymeta-android](https://github.com/dragon66/pixymeta-android)
 As of 2021/09/01:
 * ✔️ license: Eclipse Public License 1.0
 * ✔️ language: JVM-friendly
@@ -81,26 +81,26 @@ As of 2021/09/01:
 * ❌ missing Exif in PNG
 * ❌ partial/missing Exif in TIFF
 
-## sephiroth74/Android-Exif-Extended
+## [sephiroth74/Android-Exif-Extended](https://github.com/sephiroth74/Android-Exif-Extended)
 As of v1.0.8:
 * ✔️ license: Apache License 2.0
 * ✔️ language: JVM-friendly
 * ❌ unmaintained
 
-## exiftool/exiftool
+## [exiftool/exiftool](https://github.com/exiftool/exiftool)
 As of v12.30:
 * ✔️ license: Perl Artistic License
 * ❌ language: Perl
 * ✔️ read/write most
 * ❌ heavy
 
-## Exiv2/exiv2
+## [Exiv2/exiv2](https://github.com/exiv2/exiv2)
 As of v0.27.4:
 * ❌ license: GPL 2.0, preventing use of other libraries with incompatible licenses
 * ❌ language: C++
 * ✔️ read/write most
 
-## libexif/libexif
+## [libexif/libexif](https://github.com/libexif/libexif)
 As of v0.6.22:
 * ✔️ license:  LGPL 2.1
 * ❌ language: C
