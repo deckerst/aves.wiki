@@ -1,6 +1,19 @@
-| Model       | Name                       | Android Version     | API | RAM |
-| ----------- | -------------------------- | ------------------- | ---:| ---:|
-| XQ-DE72     | Sony Xperia 5 V            | 15                  | 35  | 8 GB|
-| SM-G970N    | Samsung Galaxy S10e        | 12                  | 31  | 6 GB|
-| SM-G930S    | Samsung Galaxy S7          | 8.0.0 (Oreo)        | 26  | 4 GB|
-| SM-G361F    | Samsung Galaxy Core Prime  | 5.1.1 (Marshmallow) | 22  | 1 GB|
+# Supported
+
+| Model           | XQ-DE72                               | SM-G970N            | SM-G930S          |
+| --------------- | ------------------------------------- | ------------------- | ----------------- |
+| Name            | Sony Xperia 5 V                       | Samsung Galaxy S10e | Samsung Galaxy S7 |
+| Android Version | 15                                    | 12                  | 8.0.0 (Oreo)      |
+| API             | 35                                    | 31                  | 26                |
+| RAM             | 8 GB                                  | 6 GB                | 4 GB              |
+| SoC             | Qualcomm SM8550-AB Snapdragon 8 Gen 2 | Exynos 9820         | Exynos 8890 Octa  |
+| GPU             | Adreno 740                            | Mali-G76 MP12       | Mali-T880 MP12    |
+
+# Obsolete
+
+| Model           | SM-G361F                  |
+| --------------- | ------------------------- |
+| Name            | Samsung Galaxy Core Prime |
+| Android Version | 5.1.1                     |
+| API             | 22                        |
+| RAM             | 1 GB                      |
