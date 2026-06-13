@@ -150,6 +150,13 @@ Yes. Use the pinch-to-zoom gesture on a thumbnail.
 
 Yes. Enable `Settings` > `Video` > `Controls` > `Buttons` > `Open with other player`.
 
+### Should I enable hardware acceleration to play videos?
+
+Generally, yes. Aves gives 3 options regarding hardware acceleration:
+1) `disabled`: videos are decoded using software only, which is usually more demanding on CPU, and can lead to video stuttering,
+2) `enabled`: a suitable codec is searched to decode the video with hardware acceleration, which is generally more performant but it can fail depending on the specific codecs shipped with your device,
+3) `forced`: videos are forced to be decoded using hardware acceleration via `MediaCodec`, which is generally more performant but it can fail depending on the specific codecs shipped with your device.
+
 ### Why are some items tagged with the wrong country?
 
 When an item has GPS coordinates, they are interpreted by Aves in 2 steps:
