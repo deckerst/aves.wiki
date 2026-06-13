@@ -154,8 +154,10 @@ Yes. Enable `Settings` > `Video` > `Controls` > `Buttons` > `Open with other pla
 
 Generally, yes. Aves gives 3 options regarding hardware acceleration:
 1) `disabled`: videos are decoded using software only, which is usually more demanding on CPU, and can lead to video stuttering,
-2) `enabled`: a suitable codec is searched to decode the video with hardware acceleration, which is generally more performant but it can fail depending on the specific codecs shipped with your device,
-3) `forced`: videos are forced to be decoded using hardware acceleration via `MediaCodec`, which is generally more performant but it can fail depending on the specific codecs shipped with your device.
+2) `enabled`: a suitable codec is searched to decode the video with hardware acceleration,
+3) `forced`: videos are forced to be decoded using hardware acceleration via `MediaCodec`.
+
+Options `enabled` and `forced` are generally more performant but decoding can fail or be subpar depending on the specific codecs shipped with your device.
 
 ### Why are some items tagged with the wrong country?
 
