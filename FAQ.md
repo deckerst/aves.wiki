@@ -169,6 +169,14 @@ Without geocoding services installed on the device, Aves can only provide approx
 
 If you need more precise geocoding, you should either enable the Google Mobile Services, or install something like [microG](https://microg.org/). Geocoding backend itself can be provided by [Nominatim](https://nominatim.org/).
 
+### Why is auto settings export failing?
+
+The export JSON file is not media, so Aves can only modify it if it has ownership of that file. When Aves originally creates the file, it takes ownership of it, but it may lose ownership if the file is modified by another app, or if Aves is uninstalled and reinstalled.
+
+To solve this:
+1) delete the existing export JSON file on storage with any file manager app,
+2) in Aves, disable and enable again the `auto settings export` to make sure that you give write access to the export directory so that the JSON file can be created.
+
 ### Any hidden feature?
 
 [Yes.](https://github.com/deckerst/aves/wiki/Search-Query-Syntax)
