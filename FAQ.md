@@ -12,12 +12,6 @@ No. Aves is a gallery app, not a file manager app. The difference is important w
 
 You can compare versions [here](https://github.com/deckerst/aves/wiki/App-Versions).
 
-### What are the shaders bundled with some versions of the app?
-
-Normally, when users install and launch the app for the very first time, shaders are compiled as needed (for animations, transparency, etc.) and it can look janky because performances take a hit. By precompiling and bundling shaders, the first launch is smoother.
-
-If the bundled shaders are incompatible with the user's device, it shouldn't matter, in theory. In practice, it can prevent launch in rare edge cases. Also, bundled shaders raise issues for people using hardened memory allocation for extra security (e.g. with GrapheneOS).
-
 ## Metadata
 
 ### What's in a date?
