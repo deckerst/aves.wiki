@@ -24,7 +24,7 @@ In general Aves prefers well declared metadata, and falls back to file propertie
 
 You can check whether your media items have a metadata date by opening one in Aves, checking its `Info` page, looking for dates in Exif, XMP, etc.
 
-When handling media items that lack a metadata date, Aves will suggest to "save item dates before proceeding". This will save the current `file modified date` as a metadata date (Exif or whatever is supported by the media format) before other modifications.
+When handling media items that lack a metadata date, Aves will save the current `file modified date` as a metadata date (Exif or whatever is supported by the media format) before other modifications.
 
 ## Collection
 
