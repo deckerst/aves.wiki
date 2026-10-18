@@ -10,6 +10,7 @@
 | Heap (normal)   | 368 MB                                | 256 MB              | 192 MB            |
 | Heap (large)    | 768 MB                                | 512 MB              | 512 MB            |
 | SoC             | Qualcomm SM8550-AB<br>Snapdragon 8 Gen 2 | Exynos 9820      | Exynos 8890 Octa  |
+| Cores           | 8                                     | 8                   | 8                 |
 | GPU             | Adreno 740                            | Mali-G76 MP12       | Mali-T880 MP12    |
 
 # Obsolete
