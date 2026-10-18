@@ -7,7 +7,9 @@
 | Android API     | 35                                    | 31                  | 26                |
 | MPC             | 33                                    | 31                  | 26                |
 | RAM             | 8 GB                                  | 6 GB                | 4 GB              |
-| SoC             | Qualcomm SM8550-AB<br>Snapdragon 8 Gen 2 | Exynos 9820         | Exynos 8890 Octa  |
+| Heap (normal)   | 368 MB                                | 256 MB              | 192 MB            |
+| Heap (large)    | 768 MB                                | 512 MB              | 512 MB            |
+| SoC             | Qualcomm SM8550-AB<br>Snapdragon 8 Gen 2 | Exynos 9820      | Exynos 8890 Octa  |
 | GPU             | Adreno 740                            | Mali-G76 MP12       | Mali-T880 MP12    |
 
 # Obsolete
