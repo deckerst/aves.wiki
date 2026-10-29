@@ -1,3 +1,5 @@
+# Aves
+
 | Operation                 | JPEG  | GIF  | PNG   | WEBP | TIFF  | HEIC                                                | MP4                                        |
 | ------------------------- | ----- | ---- | ----- | ---- | ----- | --------------------------------------------------- | ---- |
 | 📅 Edit date              | ✅ E   | ✅ X | ✅ E  | ✅ E  | ❌    | [#145](https://github.com/deckerst/aves/issues/145) | ✅ X |
@@ -12,3 +14,22 @@
 * I: IPTC (modify only)
 * M: MP4 (create/modify)
 * X: XMP (create/modify)
+
+# Android Libraries (Writing)
+
+| Format  |      | Pixy | kim | ExifInterface |
+| ------- | ---- | ---- | --- | ------------- |
+| JPEG    | Exif | ✅   | ✅  | ✅ |
+|         | IPTC | ✅   | ✅  | ❌ |
+|         | XMP  | ✅   | ✅  | ✅* |
+| GIF     | XMP  | ✅   | ✅  | ❌ |
+| PNG     | Exif | ✅   | ✅  | ✅ |
+|         | IPTC | ❌   | ❌  | ❌ |
+|         | XMP  | ✅   | ✅  | ✅* |
+| WEBP    | Exif | ❌   | ✅  | ✅ |
+|         | XMP  | ❌   | ✅  | ✅* |
+| TIFF    | Exif | ✅   | ❌  | ❌ |
+|         | IPTC | ✅   | ❌  | ❌ |
+|         | XMP  | ✅   | ❌  | ❌ |
+| HEIC    | Exif | ❌   | ❌  | ❌ |
+|         | XMP  | ❌   | ❌  | ❌ |
