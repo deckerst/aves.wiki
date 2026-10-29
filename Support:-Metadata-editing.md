@@ -17,19 +17,19 @@
 
 # Android Libraries (Writing)
 
-| Format  |      | Pixy | kim | ExifInterface |
-| ------- | ---- | ---- | --- | ------------- |
-| JPEG    | Exif | ✅   | ✅  | ✅ |
-|         | IPTC | ✅   | ✅  | ❌ |
-|         | XMP  | ✅   | ✅  | ✅* |
-| GIF     | XMP  | ✅   | ✅  | ❌ |
-| PNG     | Exif | ✅   | ✅  | ✅ |
-|         | IPTC | ❌   | ❌  | ❌ |
-|         | XMP  | ✅   | ✅  | ✅* |
-| WEBP    | Exif | ❌   | ✅  | ✅ |
-|         | XMP  | ❌   | ✅  | ✅* |
-| TIFF    | Exif | ✅   | ❌  | ❌ |
-|         | IPTC | ✅   | ❌  | ❌ |
-|         | XMP  | ✅   | ❌  | ❌ |
-| HEIC    | Exif | ❌   | ❌  | ❌ |
-|         | XMP  | ❌   | ❌  | ❌ |
+| Format  |      | Pixy | kim | ExifInterface | commons-imaging |
+| ------- | ---- | ---- | --- | ------------- | --------------- |
+| JPEG    | Exif | ✅   | ✅  | ✅            | ✅
+|         | IPTC | ✅   | ✅  | ❌            | ❌ ("soon")
+|         | XMP  | ✅   | ✅  | ✅*           | ✅
+| GIF     | XMP  | ✅   | ✅  | ❌            | ✅
+| PNG     | Exif | ✅   | ✅  | ✅            | ❌
+|         | IPTC | ❌   | ❌  | ❌            | ❌
+|         | XMP  | ✅   | ✅  | ✅*           | ✅
+| WEBP    | Exif | ❌   | ✅  | ✅            | ❌
+|         | XMP  | ❌   | ✅  | ✅*           | ❌
+| TIFF    | Exif | ✅   | ❌  | ❌            | ?
+|         | IPTC | ✅   | ❌  | ❌            | ❌
+|         | XMP  | ✅   | ❌  | ❌            | ✅
+| HEIC    | Exif | ❌   | ❌  | ❌            | ❌
+|         | XMP  | ❌   | ❌  | ❌            | ❌
